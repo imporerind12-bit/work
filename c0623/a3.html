@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>포레스트 리솜 | 뉴스</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Noto Sans KR',sans-serif;
+    color:#333;
+    background:#fff;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header{
+    width:100%;
+    background:#fff;
+    border-bottom:1px solid #eee;
+}
+
+.header-inner{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+/* 로고 */
+.logo img{
+    height:40px;
+    object-fit:contain;
+    cursor:pointer;
+}
+
+/* util menu */
+.util-menu{
+    display:flex;
+    gap:15px;
+    font-size:12px;
+}
+
+.util-menu a{
+    text-decoration:none;
+    color:#666;
+}
+
+.util-menu a:hover{
+    color:#0c6b39;
+}
+
+/* GNB */
+.gnb{
+    border-top:1px solid #eee;
+}
+
+.gnb ul{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:center;
+    gap:60px;
+    padding:18px 0;
+    list-style:none;
+}
+
+.gnb ul li{
+    font-weight:500;
+    cursor:pointer;
+}
+
+.gnb ul li:hover{
+    color:#0c6b39;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    height:350px;
+    background:url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e')
+    center center/cover no-repeat;
+    position:relative;
+}
+
+.hero::before{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.35);
+}
+
+.hero-content{
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    color:#fff;
+    text-align:center;
+}
+
+.hero-content h1{
+    font-size:54px;
+    font-weight:300;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+
+.container{
+    width:1200px;
+    max-width:95%;
+    margin:auto;
+}
+
+.breadcrumb{
+    margin:50px 0 15px;
+    color:#888;
+    font-size:14px;
+}
+
+.breadcrumb span{
+    margin:0 8px;
+}
+
+.page-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.page-title h2{
+    font-size:42px;
+    font-weight:300;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.news-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.news-table thead th{
+    border-top:2px solid #222;
+    border-bottom:1px solid #ddd;
+    padding:18px;
+    background:#fafafa;
+}
+
+.news-table tbody td{
+    padding:22px 15px;
+    border-bottom:1px solid #eee;
+    text-align:center;
+}
+
+.news-table tbody td.title{
+    text-align:left;
+}
+
+.news-table tbody tr:hover{
+    background:#fafafa;
+}
+
+/* =========================
+   PAGINATION
+========================= */
+
+.pagination{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+    margin:60px 0 100px;
+}
+
+.pagination a{
+    width:36px;
+    height:36px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border:1px solid #ddd;
+    text-decoration:none;
+    color:#333;
+    background:#fff;
+}
+
+.pagination a.active{
+    background:#333;
+    color:#fff;
+    border-color:#333;
+}
+
+.pagination a:hover{
+    border-color:#333;
+}
+
+.pagination a.nav{
+    background:#fafafa;
+}
+
+/* responsive */
+@media(max-width:768px){
+    .hero{height:250px;}
+    .hero-content h1{font-size:38px;}
+    .gnb ul{gap:25px;}
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+
+    <div class="header-inner">
+
+        <!-- 🔥 더블클릭 기능 적용 -->
+        <div class="logo">
+            <img id="logoImg" src="header.png" alt="FOREST RESOM LOGO">
+        </div>
+
+        <div class="util-menu">
+            <a href="#">회원예약</a>
+            <a href="#">패키지 예약</a>
+            <a href="#">부대시설 예약</a>
+            <a href="#">회원가입</a>
+            <a href="#">로그인</a>
+        </div>
+
+    </div>
+
+    <nav class="gnb">
+        <ul>
+            <li>포레스트</li>
+            <li>스파</li>
+            <li>객실</li>
+            <li>특별한 경험</li>
+            <li>부대시설</li>
+            <li>브랜드소개</li>
+        </ul>
+    </nav>
+
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>NEWS</h1>
+    </div>
+</section>
+
+<!-- ================= CONTENT ================= -->
+<div class="container">
+
+    <div class="breadcrumb">
+        HOME <span>></span> 포레스트 <span>></span> 뉴스
+    </div>
+
+    <div class="page-title">
+        <h2>뉴스</h2>
+    </div>
+
+    <table class="news-table">
+        <thead>
+            <tr>
+                <th width="100">번호</th>
+                <th>제목</th>
+                <th width="150">리조트</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>15</td>
+                <td class="title">리솜 뉴스 1</td>
+                <td>포레스트</td>
+            </tr>
+            <tr>
+                <td>14</td>
+                <td class="title">리솜 뉴스 2</td>
+                <td>포레스트</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- pagination -->
+    <div class="pagination">
+        <a href="#" class="nav">«</a>
+        <a href="#" class="nav">‹</a>
+        <a href="#" class="active">1</a>
+        <a href="#">2</a>
+        <a href="#" class="nav">›</a>
+        <a href="#" class="nav">»</a>
+    </div>
+
+</div>
+
+<!-- ================= JS (더블클릭 이동 기능) ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const logo = document.getElementById("logoImg");
+
+    // 🔥 더블클릭 시 이동
+    logo.addEventListener("dblclick", function () {
+        window.location.href = "https://www.resom.co.kr";
+    });
+
+});
+</script>
+
+</body>
+</html>

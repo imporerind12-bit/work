@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>뉴스</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Noto Sans KR', sans-serif;
+    color:#333;
+    background:#fff;
+}
+
+.container{
+    width:1200px;
+    margin:0 auto;
+    padding:40px 0 80px;
+}
+
+/* breadcrumb */
+.breadcrumb{
+    text-align:right;
+    font-size:13px;
+    color:#777;
+    margin-bottom:50px;
+}
+
+.breadcrumb span{
+    margin:0 8px;
+}
+
+/* title */
+.page-title{
+    font-size:60px;
+    font-weight:700;
+    margin-bottom:60px;
+}
+
+/* search */
+.search-wrap{
+    display:flex;
+    justify-content:flex-end;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.search-wrap select{
+    width:120px;
+    height:42px;
+    border:1px solid #d9d9d9;
+    padding:0 10px;
+    font-size:15px;
+}
+
+.search-wrap input{
+    width:320px;
+    height:42px;
+    border:1px solid #d9d9d9;
+    padding:0 12px;
+}
+
+.search-wrap button{
+    width:80px;
+    height:42px;
+    border:none;
+    background:#8c8c8c;
+    color:#fff;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.search-wrap button:hover{
+    background:#666;
+}
+
+/* board */
+.board{
+    border-top:3px solid #333;
+    border-bottom:2px solid #333;
+}
+
+.board table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.board th{
+    height:60px;
+    font-size:18px;
+    font-weight:700;
+    border-bottom:1px solid #ddd;
+}
+
+.board td{
+    height:68px;
+    border-bottom:1px solid #eee;
+    font-size:17px;
+}
+
+.board tr:last-child td{
+    border-bottom:none;
+}
+
+.num{
+    width:100px;
+    text-align:center;
+}
+
+.title{
+    padding-left:20px;
+}
+
+.title a{
+    text-decoration:none;
+    color:#333;
+}
+
+.title a:hover{
+    color:#8d6b45;
+}
+
+.resort{
+    width:180px;
+    text-align:center;
+    color:#666;
+}
+
+.board tbody tr:hover{
+    background:#fafafa;
+}
+
+/* pagination */
+.pagination{
+    margin-top:40px;
+    display:flex;
+    justify-content:center;
+    gap:2px;
+}
+
+.pagination a{
+    width:34px;
+    height:34px;
+    border:1px solid #ddd;
+    text-decoration:none;
+    color:#666;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:14px;
+}
+
+.pagination a.active{
+    background:#8d8d8d;
+    color:#fff;
+    border-color:#8d8d8d;
+}
+
+.pagination a:hover{
+    background:#f2f2f2;
+}
+
+/* responsive */
+@media(max-width:1280px){
+    .container{
+        width:95%;
+    }
+}
+
+@media(max-width:768px){
+
+    .page-title{
+        font-size:42px;
+    }
+
+    .search-wrap{
+        flex-wrap:wrap;
+    }
+
+    .search-wrap select,
+    .search-wrap input,
+    .search-wrap button{
+        width:100%;
+    }
+
+    .board th,
+    .board td{
+        font-size:14px;
+    }
+
+    .num{
+        width:70px;
+    }
+
+    .resort{
+        width:100px;
+    }
+}
+.write-container{
+margin-bottom:60px;
+}
+
+.write-wrap{
+border-top:3px solid #333;
+border-bottom:2px solid #333;
+}
+
+.form-row{
+display:flex;
+border-bottom:1px solid #E5E5E5;
+}
+
+.form-row:last-child{
+border-bottom:none;
+}
+
+.form-label{
+width:180px;
+background:#f8f8f8;
+padding:22px;
+font-weight:600;
+display:flex;
+align-items:center;
+}
+
+.form-content{
+flex:1;
+padding:15px;
+}
+
+.form-content input[type="text"]{
+width:100%;
+height:45px;
+border:1px solid #DCDCDC;
+padding:0 12px;
+font-size:15px;
+}
+
+.form-content textarea{
+width:100%;
+height:300px;
+border:1px solid #DCDCDC;
+padding:15px;
+resize:vertical;
+font-size:15px;
+line-height:1.6;
+}
+
+.button-area{
+margin-top:40px;
+display:flex;
+justify-content:center;
+gap:10px;
+}
+
+.btn{
+width:140px;
+height:48px;
+border:none;
+cursor:pointer;
+font-size:15px;
+font-weight:600;
+}
+
+.btn-list{
+background:#f1f1f1;
+color:#333;
+border:1px solid #ddd;
+}
+
+.btn-save{
+background:#777;
+color:#fff;
+}
+
+.btn-list:hover{
+background:#e5e5e5;
+}
+
+.btn-save:hover{
+background:#555;
+}
+
+.required{
+color:red;
+margin-left:3px;
+}
+
+@media(max-width:768px){
+
+.form-row{
+flex-direction:column;
+}
+
+.form-label{
+width:100%;
+padding:15px;
+}
+
+.button-area{
+flex-direction:column;
+align-items:center;
+}
+
+.btn{
+width:100%;
+max-width:300px;
+}
+}
+
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="breadcrumb">
+        HOME <span>›</span> 포레스트 <span>›</span> 뉴스
+    </div>
+
+    <h1 class="page-title">뉴스</h1>
+
+
+<!-- 글쓰기 영역 추가 -->
+<div class="write-container">
+
+<form action="#" method="post">
+
+<div class="write-wrap">
+
+<div class="form-row">
+<div class="form-label">
+제목 <span class="required">*</span>
+</div>
+<div class="form-content">
+<input type="text"
+name="title"
+placeholder="제목을 입력하세요">
+</div>
+</div>
+
+<div class="form-row">
+<div class="form-label">
+내용 <span class="required">*</span>
+</div>
+<div class="form-content">
+<textarea name="content"
+placeholder="내용을 입력하세요"></textarea>
+</div>
+</div>
+
+</div>
+
+<div class="button-area">
+<button type="button" class="btn btn-list">
+목록
+</button>
+
+<button type="submit" class="btn btn-save">
+등록
+</button>
+</div>
+
+</form>
+
+</div>
+
+    <div class="search-wrap">
+
+
+    
+        <select>
+            <option>제목</option>
+            <option>내용</option>
+        </select>
+
+        <input type="text" placeholder="">
+        <button>검색</button>
+    </div>
+
+    <div class="board">
+
+        <table>
+            <thead>
+                <tr>
+                    <th class="num">번호</th>
+                    <th>제목</th>
+                    <th class="resort">리조트</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td class="num">15</td>
+                    <td class="title">
+                        <a href="#">[PB] 리솜 프리미엄 LA 갈비 세트 출시</a>
+                    </td>
+                    <td class="resort">포레스트</td>
+                </tr>
+
+                <tr>
+                    <td class="num">14</td>
+                    <td class="title">
+                        <a href="#">[2025 사진공모전] 눈부시게 푸른 날 수상작 발표</a>
+                    </td>
+                    <td class="resort">포레스트</td>
+                </tr>
+
+                <tr>
+                    <td class="num">13</td>
+                    <td class="title">
+                        <a href="#">[포레스트]사우나 및 스파 전 시설 휴장 안내 (3.30~4.5)</a>
+                    </td>
+                    <td class="resort">포레스트</td>
+                </tr>
+
+                <tr>
+                    <td class="num">12</td>
+                    <td class="title">
+                        <a href="#">[리솜리조트] CCM 인증 획득 안내</a>
+                    </td>
+                    <td class="resort">포레스트</td>
+                </tr>
+
+                <tr>
+                    <td class="num">11</td>
+                    <td class="title">
+                        <a href="#">유아용 웨건 '폼포라(pompolar)' 무료 대여 서비스</a>
+                    </td>
+                    <td class="resort">포레스트</td>
+                </tr>
+
+                <tr>
+                    <td class="num">10</td>
+                    <td class="title">
+                        <a href="#">해브나인 스파 아쿠아슈즈 필수착용 안내</a>
+                    </td>
+                    <td class="resort">포레스트</td>
+                </tr>
+
+                <tr>
+                    <td class="num">9</td>
+                    <td class="title">
+                        <a href="#">제1회 호반 시그니처 메뉴 경진대회 개최</a>
+                    </td>
+                    <td class="resort">포레스트</td>
+                </tr>
+
+                <tr>
+                    <td class="num">8</td>
+                    <td class="title">
+                        <a href="#">[2025 사진공모전] 눈부시게 푸른 날</a>
+                    </td>
+                    <td class="resort">포레스트</td>
+                </tr>
+
+                <tr>
+                    <td class="num">7</td>
+                    <td class="title">
+                        <a href="#">[PB] 어메니티(리프레젠트2) 리뉴얼 안내</a>
+                    </td>
+                    <td class="resort">포레스트</td>
+                </tr>
+
+                <tr>
+                    <td class="num">6</td>
+                    <td class="title">
+                        <a href="#">익스프레스 체크아웃 서비스 오픈</a>
+                    </td>
+                    <td class="resort">포레스트</td>
+                </tr>
+
+                <tr>
+                    <td class="num">5</td>
+                    <td class="title">
+                        <a href="#">안전한 먹거리 제공을 위해 한국식품안전관리인증원 MOU 체결</a>
+                    </td>
+                    <td class="resort">포레스트</td>
+                </tr>
+
+                <tr>
+                    <td class="num">4</td>
+                    <td class="title">
+                        <a href="#">해브나인 스파 이용요금 인상안내</a>
+                    </td>
+                    <td class="resort">포레스트</td>
+                </tr>
+
+            </tbody>
+        </table>
+
+    </div>
+
+    <div class="pagination">
+        <a href="#">≪</a>
+        <a href="#">＜</a>
+        <a href="#" class="active">1</a>
+        <a href="#">2</a>
+        <a href="#">＞</a>
+        <a href="#">≫</a>
+    </div>
+
+</div>
+
+</body>
+</html>

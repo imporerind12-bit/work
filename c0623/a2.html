@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weekly Best</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Pretendard',sans-serif;
+}
+
+body{
+background:#fff;
+color:#222;
+}
+
+.container{
+width:1200px;
+margin:auto;
+}
+
+/* HERO */
+
+.hero{
+height:450px;
+background:
+linear-gradient(
+135deg,
+#ff4fa3,
+#ff5cb8,
+#ff74c6
+);
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:80px;
+font-weight:800;
+line-height:1;
+}
+
+.hero p{
+font-size:24px;
+margin-top:20px;
+}
+
+/* NAV */
+
+.section-nav{
+background:#0054d1;
+height:60px;
+display:flex;
+justify-content:center;
+align-items:center;
+gap:40px;
+}
+
+.section-nav a{
+color:white;
+text-decoration:none;
+font-weight:600;
+}
+
+/* SECTION */
+
+.section{
+padding:80px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:50px;
+}
+
+.section-title h2{
+font-size:36px;
+margin-bottom:10px;
+}
+
+.section-title p{
+font-size:18px;
+color:#ff4b8d;
+}
+
+/* FEATURE */
+
+.feature{
+background:#fff;
+border-radius:20px;
+box-shadow:0 5px 25px rgba(0,0,0,.08);
+overflow:hidden;
+display:grid;
+grid-template-columns: 500px 1fr;
+margin-bottom:60px;
+}
+
+.feature img{
+width:100%;
+height:350px;
+object-fit:cover;
+}
+
+.feature-content{
+padding:35px;
+}
+
+.feature-content h3{
+font-size:30px;
+margin-bottom:20px;
+}
+
+.feature-content p{
+line-height:1.8;
+}
+
+/* CARD GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:24px;
+}
+
+.card{
+background:#fff;
+border-radius:14px;
+overflow:hidden;
+transition:.25s;
+box-shadow:0 3px 15px rgba(0,0,0,.06);
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card-body{
+padding:14px;
+}
+
+.card-title{
+font-size:15px;
+font-weight:600;
+line-height:1.5;
+height:48px;
+overflow:hidden;
+}
+
+.price{
+margin-top:10px;
+font-size:22px;
+font-weight:700;
+color:#ff2266;
+}
+
+.more-wrap{
+text-align:center;
+margin-top:50px;
+}
+
+.more-btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+width:280px;
+height:56px;
+border-radius:40px;
+background:#1677ff;
+color:white;
+font-weight:600;
+text-decoration:none;
+}
+
+/* COLOR SECTIONS */
+
+.bg-pink{
+background:#fff2f7;
+}
+
+.bg-green{
+background:#e7fff3;
+}
+
+.bg-yellow{
+background:#fff8e5;
+}
+
+.bg-purple{
+background:#f3efff;
+}
+
+.bg-red{
+background:#fff0f0;
+}
+
+/* FOOTER */
+
+footer{
+padding:60px 0;
+background:#fafafa;
+margin-top:100px;
+border-top:1px solid #eee;
+}
+
+footer p{
+text-align:center;
+color:#888;
+line-height:2;
+}
+
+@media(max-width:1200px){
+
+.container{
+width:95%;
+}
+
+.grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.feature{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:54px;
+}
+
+}
+
+@media(max-width:768px){
+
+.grid{
+grid-template-columns:1fr;
+}
+
+.hero{
+height:320px;
+}
+
+.hero h1{
+font-size:42px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<section class="hero">
+<h1>Weekly Best</h1>
+<p>기분 좋은 여행의 시작</p>
+</section>
+
+<nav class="section-nav">
+<a href="#">유럽</a>
+<a href="#">동남아</a>
+<a href="#">일본</a>
+<a href="#">국내</a>
+</nav>
+
+<section class="section bg-pink">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Weekly Best</h2>
+<p>기분 좋은 여행 아이템</p>
+</div>
+
+<div class="feature">
+<img src="https://picsum.photos/800/500?1">
+<div class="feature-content">
+<h3>네덜란드 튤립 여행</h3>
+<p>
+봄 시즌 대표 인기상품.
+암스테르담, 풍차마을, 튤립정원을 함께 즐기는 일정.
+</p>
+</div>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://picsum.photos/400/300?11">
+<div class="card-body">
+<div class="card-title">
+스위스 알프스 7일
+</div>
+<div class="price">2,490,000원~</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?12">
+<div class="card-body">
+<div class="card-title">
+파리 & 런던 여행
+</div>
+<div class="price">2,890,000원~</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?13">
+<div class="card-body">
+<div class="card-title">
+이탈리아 일주
+</div>
+<div class="price">2,590,000원~</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?14">
+<div class="card-body">
+<div class="card-title">
+스페인 완전일주
+</div>
+<div class="price">2,790,000원~</div>
+</div>
+</div>
+
+</div>
+
+<div class="more-wrap">
+<a href="#" class="more-btn">
+더 많은 상품 보기
+</a>
+</div>
+
+</div>
+
+</section>
+
+<section class="section bg-green">
+<div class="container">
+
+<div class="section-title">
+<h2>동남아 베스트</h2>
+<p>기분 좋은 여행</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://picsum.photos/400/300?21">
+<div class="card-body">
+<div class="card-title">다낭 4박5일</div>
+<div class="price">699,000원~</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?22">
+<div class="card-body">
+<div class="card-title">푸꾸옥 휴양</div>
+<div class="price">899,000원~</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?23">
+<div class="card-body">
+<div class="card-title">세부 리조트</div>
+<div class="price">799,000원~</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?24">
+<div class="card-body">
+<div class="card-title">방콕 파타야</div>
+<div class="price">699,000원~</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>
+하나투어 프로모션 페이지 스타일 클론<br>
+HTML / CSS Template
+</p>
+</footer>
+
+</body>
+</html>

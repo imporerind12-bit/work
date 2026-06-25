@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>Hanmi Global Sustainability</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Noto Sans KR", Arial, sans-serif;
+    color:#222;
+}
+
+
+/* HEADER */
+
+.header{
+    height:82px;
+    border-top:1px solid #eee;
+    border-bottom:1px solid #ddd;
+
+    display:flex;
+    align-items:center;
+
+    padding:0 48px;
+
+    background:#fff;
+}
+
+
+.logo{
+    width:330px;
+    display:flex;
+    align-items:center;
+}
+
+
+.logo img{
+    width:190px;
+    height:auto;
+}
+
+
+
+
+.nav{
+
+    flex:1;
+    display:flex;
+    justify-content:center;
+    gap:80px;
+
+}
+
+
+.nav a{
+
+    text-decoration:none;
+    color:#222;
+    font-size:17px;
+    font-weight:500;
+
+}
+
+
+
+
+.right-menu{
+
+    width:220px;
+
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+
+    gap:50px;
+
+}
+
+
+
+
+.lang{
+
+    width:100px;
+    height:32px;
+
+    border:1px solid #bbb;
+    border-radius:10px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:14px;
+}
+
+
+
+
+.search{
+
+    width:40px;
+    height:40px;
+
+    border-radius:50%;
+
+    background:#1682d8;
+
+    position:relative;
+
+}
+
+
+
+.search::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:12px;
+    height:12px;
+
+    border:2px solid white;
+
+    border-radius:50%;
+
+    left:12px;
+    top:10px;
+
+}
+
+
+.search::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:8px;
+
+    height:2px;
+
+    background:white;
+
+    transform:rotate(45deg);
+
+    left:25px;
+    top:25px;
+
+}
+
+
+
+
+
+/* HERO */
+
+.hero{
+
+    padding:90px;
+
+    background:#f5f7f8;
+
+}
+
+
+.hero h1{
+
+    font-size:42px;
+
+    margin-bottom:15px;
+
+}
+
+
+.hero p{
+
+    color:#666;
+
+}
+
+
+
+
+
+/* CONTENT */
+
+.container{
+
+    width:1200px;
+
+    margin:70px auto 100px;
+
+}
+
+
+
+
+.title{
+
+    font-size:36px;
+
+    font-weight:600;
+
+    margin-bottom:60px;
+
+}
+
+
+
+
+
+.archive{
+
+    margin-bottom:80px;
+
+}
+
+
+
+
+.archive h2{
+
+    font-size:24px;
+
+    margin-bottom:25px;
+
+    font-weight:600;
+
+}
+
+
+
+
+.file-list{
+
+    border-top:2px solid #222;
+
+}
+
+
+
+
+.file-item{
+
+    height:72px;
+
+    border-bottom:1px solid #ddd;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:0 25px;
+
+    font-size:16px;
+
+    transition:.2s;
+
+}
+
+
+
+
+.file-item:hover{
+
+    background:#f7f7f7;
+
+}
+
+
+
+
+
+.file-item button{
+
+    width:75px;
+
+    height:32px;
+
+    background:white;
+
+    border:1px solid #aaa;
+
+    border-radius:3px;
+
+    cursor:pointer;
+
+    font-size:13px;
+
+}
+
+
+
+
+
+.policy{
+
+    margin-top:90px;
+
+}
+
+
+
+
+.footer{
+
+    background:#111;
+
+    color:#aaa;
+
+    padding:50px;
+
+    font-size:14px;
+
+}
+
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<header class="header">
+
+
+<div class="logo">
+
+<img src="logo.png" alt="HG Hanmi Global">
+
+</div>
+
+
+
+
+<nav class="nav">
+
+<a href="#">Overview</a>
+<a href="#">Sustainability</a>
+<a href="#">Environmental</a>
+<a href="#">Social</a>
+<a href="#">Governance</a>
+<a href="#">Appendix</a>
+
+</nav>
+
+
+
+<div class="right-menu">
+
+<div class="lang">
+Korean
+</div>
+
+
+<div class="search"></div>
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+<section class="hero">
+
+<h1>자료실</h1>
+
+<p>
+지속가능경영 관련 보고서와 자료입니다.
+</p>
+
+</section>
+
+
+
+
+
+
+
+<!-- CONTENT 교체 영역 -->
+
+<div class="container">
+
+
+<h1 class="title">
+자료실
+</h1>
+
+
+
+<section class="archive">
+
+
+<h2>
+보고서 아카이브
+</h2>
+
+
+<div class="file-list">
+
+
+<div class="file-item">
+<span>2024 지속가능경영 보고서 (국문)</span>
+<button>VIEW</button>
+</div>
+
+
+<div class="file-item">
+<span>2024 지속가능경영 보고서 (영문)</span>
+<button>VIEW</button>
+</div>
+
+
+<div class="file-item">
+<span>2023 지속가능경영 보고서</span>
+<button>VIEW</button>
+</div>
+
+
+<div class="file-item">
+<span>2022 지속가능경영 보고서</span>
+<button>VIEW</button>
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+<section class="archive policy">
+
+
+<h2>
+정책 및 인증
+</h2>
+
+
+
+<div class="file-list">
+
+
+
+<div class="file-item">
+<span>ESG 위원회 운영 규정</span>
+<button>PDF</button>
+</div>
+
+
+<div class="file-item">
+<span>기후변화센터 RE100 민간추진파트너십</span>
+<button>PDF</button>
+</div>
+
+
+<div class="file-item">
+<span>품질환경안전보건방침 국문</span>
+<button>PDF</button>
+</div>
+
+
+<div class="file-item">
+<span>품질환경안전보건방침 영문</span>
+<button>PDF</button>
+</div>
+
+
+<div class="file-item">
+<span>HG 10대 안전 수칙</span>
+<button>PDF</button>
+</div>
+
+
+<div class="file-item">
+<span>한미글로벌 인권경영방침</span>
+<button>PDF</button>
+</div>
+
+
+<div class="file-item">
+<span>한미글로벌 개인정보보호 내부관리계획 규정</span>
+<button>PDF</button>
+</div>
+
+
+<div class="file-item">
+<span>한미글로벌 기업지배구조 헌장</span>
+<button>PDF</button>
+</div>
+
+
+<div class="file-item">
+<span>한미글로벌 윤리규정</span>
+<button>PDF</button>
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+</div>
+
+
+
+
+
+
+
+<footer class="footer">
+
+COPYRIGHT © HANMI GLOBAL
+
+</footer>
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEWS</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Pretendard',sans-serif;
+    color:#333;
+    background:#fff;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+/* Hero */
+.hero{
+    height:320px;
+    background:url('https://images.unsplash.com/photo-1506744038136-46273834b3fb')
+    center/cover no-repeat;
+    position:relative;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.35);
+}
+
+.hero-content{
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    color:white;
+    z-index:2;
+}
+
+.hero-content h1{
+    font-size:48px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.hero-content p{
+    font-size:18px;
+    opacity:.9;
+}
+
+/* Container */
+.container{
+    width:1200px;
+    max-width:95%;
+    margin:70px auto;
+}
+
+/* Search */
+.search-box{
+    display:flex;
+    justify-content:flex-end;
+    gap:10px;
+    margin-bottom:30px;
+}
+
+.search-box select,
+.search-box input{
+    height:44px;
+    border:1px solid #ddd;
+    padding:0 15px;
+}
+
+.search-box input{
+    width:260px;
+}
+
+.search-box button{
+    width:90px;
+    border:none;
+    background:#2c5d43;
+    color:white;
+    cursor:pointer;
+}
+
+/* Table */
+.news-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.news-table thead{
+    border-top:2px solid #222;
+    border-bottom:1px solid #ddd;
+}
+
+.news-table th{
+    height:60px;
+    font-size:15px;
+    font-weight:600;
+}
+
+.news-table td{
+    height:70px;
+    border-bottom:1px solid #eee;
+    text-align:center;
+    font-size:15px;
+}
+
+.news-table td.title{
+    text-align:left;
+    padding:0 20px;
+}
+
+.news-table tr:hover{
+    background:#fafafa;
+}
+
+/* Pagination */
+.pagination{
+    display:flex;
+    justify-content:center;
+    margin-top:50px;
+    gap:8px;
+}
+
+.pagination a{
+    width:40px;
+    height:40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border:1px solid #ddd;
+    transition:.2s;
+}
+
+.pagination a.active{
+    background:#2c5d43;
+    color:white;
+    border-color:#2c5d43;
+}
+
+.pagination a:hover{
+    background:#f3f3f3;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .hero{
+        height:220px;
+    }
+
+    .hero-content h1{
+        font-size:34px;
+    }
+
+    .search-box{
+        flex-direction:column;
+    }
+
+    .search-box input{
+        width:100%;
+    }
+
+    .news-table th:nth-child(1),
+    .news-table td:nth-child(1){
+        display:none;
+    }
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>NEWS</h1>
+        <p>포레스트 리솜 소식과 공지사항</p>
+    </div>
+</section>
+
+<div class="container">
+
+    <div class="search-box">
+        <select>
+            <option>전체</option>
+            <option>공지</option>
+            <option>이벤트</option>
+        </select>
+
+        <input type="text" placeholder="검색어를 입력하세요">
+        <button>검색</button>
+    </div>
+
+    <table class="news-table">
+        <thead>
+        <tr>
+            <th width="10%">번호</th>
+            <th>제목</th>
+            <th width="15%">작성일</th>
+            <th width="10%">조회수</th>
+        </tr>
+        </thead>
+
+        <tbody>
+        <tr>
+            <td>25</td>
+            <td class="title">리솜 프리미엄 LA갈비 세트 출시 안내</td>
+            <td>2025.06.10</td>
+            <td>512</td>
+        </tr>
+
+        <tr>
+            <td>24</td>
+            <td class="title">2025 사진공모전 수상작 발표</td>
+            <td>2025.05.21</td>
+            <td>924</td>
+        </tr>
+
+        <tr>
+            <td>23</td>
+            <td class="title">CCM 인증 획득 안내</td>
+            <td>2025.05.08</td>
+            <td>731</td>
+        </tr>
+
+        <tr>
+            <td>22</td>
+            <td class="title">유아용 웨건 무료 대여 서비스</td>
+            <td>2025.04.17</td>
+            <td>845</td>
+        </tr>
+
+        <tr>
+            <td>21</td>
+            <td class="title">해브나인 스파 이용 안내</td>
+            <td>2025.04.03</td>
+            <td>1294</td>
+        </tr>
+        </tbody>
+    </table>
+
+    <div class="pagination">
+        <a href="#">«</a>
+        <a href="#" class="active">1</a>
+        <a href="#">2</a>
+        <a href="#">3</a>
+        <a href="#">4</a>
+        <a href="#">»</a>
+    </div>
+
+</div>
+
+</body>
+</html>

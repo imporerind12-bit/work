@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>뉴스</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Noto Sans KR", Arial, sans-serif;
+    color: #222;
+    background: #fff;
+}
+
+.container {
+    width: 1000px;
+    margin: 0 auto;
+    padding-top: 25px;
+}
+
+/* 상단 */
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+h1 {
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.breadcrumb {
+    font-size: 13px;
+    color: #777;
+    margin-top: 5px;
+}
+
+.breadcrumb span {
+    margin: 0 8px;
+}
+
+
+/* 검색 */
+.search-box {
+    margin-top: 25px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+select,
+input {
+    height: 30px;
+    border: 1px solid #ddd;
+}
+
+select {
+    width: 90px;
+    padding-left: 8px;
+}
+
+input {
+    width: 290px;
+}
+
+button {
+    width: 60px;
+    height: 30px;
+    border: none;
+    background: #777;
+    color: white;
+    font-weight: bold;
+}
+
+
+/* 테이블 */
+.board {
+    margin-top: 15px;
+    border-top: 2px solid #333;
+    border-bottom: 2px solid #333;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    height: 45px;
+    font-size: 14px;
+}
+
+td {
+    height: 45px;
+    border-top: 1px solid #ddd;
+    font-size: 14px;
+}
+
+.num {
+    width: 100px;
+    text-align: center;
+}
+
+.title {
+    text-align: left;
+    padding-left: 15px;
+}
+
+.category {
+    width: 130px;
+    text-align: center;
+    color: #555;
+}
+
+
+/* 페이지 */
+.pagination {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.pagination a {
+    display: flex;
+    width: 30px;
+    height: 30px;
+    border: 1px solid #ddd;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    text-decoration: none;
+    color: #555;
+}
+
+.pagination .active {
+    background: #777;
+    color: #fff;
+}
+
+
+/* 모바일 */
+@media(max-width:1050px){
+
+.container{
+    width:95%;
+}
+
+input{
+    width:200px;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<div class="container">
+
+
+    <div class="top">
+
+        <h1>뉴스</h1>
+
+        <div class="breadcrumb">
+            HOME <span>›</span> 프레스트 <span>›</span> 뉴스
+        </div>
+
+    </div>
+
+
+    <div class="search-box">
+
+        <select>
+            <option>제목</option>
+        </select>
+
+        <input type="text">
+
+        <button>검색</button>
+
+    </div>
+
+
+
+    <div class="board">
+
+        <table>
+
+        <thead>
+        <tr>
+            <th class="num">번호</th>
+            <th class="title">제목</th>
+            <th class="category">리조트</th>
+        </tr>
+        </thead>
+
+
+        <tbody>
+
+        <tr>
+            <td class="num">15</td>
+            <td class="title">[PB] 리솜 프리미엄 LA 갈비 세트 출시</td>
+            <td class="category">프레스트</td>
+        </tr>
+
+        <tr>
+            <td class="num">14</td>
+            <td class="title">[2025 사진공모전] 눈부시게 푸르른 날 수상작 발표</td>
+            <td class="category">프레스트</td>
+        </tr>
+
+
+        <tr>
+            <td class="num">13</td>
+            <td class="title">[포레스트시우나 및 스파 전 시설 휴장 안내 (3.30 ~ 4.5)</td>
+            <td class="category">프레스트</td>
+        </tr>
+
+
+        <tr>
+            <td class="num">12</td>
+            <td class="title">[리솜리조트] CCM 인증 획득 안내</td>
+            <td class="category">프레스트</td>
+        </tr>
+
+
+        <tr>
+            <td class="num">11</td>
+            <td class="title">유아용 웨건 '폼포라(pompolar)' 무료 대여 서비스</td>
+            <td class="category">프레스트</td>
+        </tr>
+
+
+        <tr>
+            <td class="num">10</td>
+            <td class="title">해브나인 스파 아쿠아슈즈 필수착용 안내 (25.11.01~)</td>
+            <td class="category">프레스트</td>
+        </tr>
+
+
+        <tr>
+            <td class="num">9</td>
+            <td class="title">제1회 호반 시그니처 메뉴 경진대회 개최</td>
+            <td class="category">프레스트</td>
+        </tr>
+
+
+        <tr>
+            <td class="num">8</td>
+            <td class="title">[2025 사진공모전] 눈부시게 푸르른 날</td>
+            <td class="category">프레스트</td>
+        </tr>
+
+
+        <tr>
+            <td class="num">7</td>
+            <td class="title">[PB] 어메니티(리프레젠트2) 리뉴얼 안내</td>
+            <td class="category">프레스트</td>
+        </tr>
+
+
+        <tr>
+            <td class="num">6</td>
+            <td class="title">익스프레스 체크아웃 서비스 오픈</td>
+            <td class="category">프레스트</td>
+        </tr>
+
+
+        <tr>
+            <td class="num">5</td>
+            <td class="title">안전한 먹거리 제공을 위해 한국식품안전관리인증원MOU체결</td>
+            <td class="category">프레스트</td>
+        </tr>
+
+
+        <tr>
+            <td class="num">4</td>
+            <td class="title">해브나인 스파 이용요금 인상안내</td>
+            <td class="category">프레스트</td>
+        </tr>
+
+        </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <div class="pagination">
+
+        <a>«</a>
+        <a>‹</a>
+        <a class="active">1</a>
+        <a>2</a>
+        <a>›</a>
+        <a>»</a>
+
+    </div>
+
+
+</div>
+
+
+</body>
+</html>
